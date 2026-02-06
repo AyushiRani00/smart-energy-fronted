@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Energy Predictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>AI-Powered Smart Energy Consumption Predictor</h1>
+
+    <label>Household Size:</label>
+    <input type="number" id="household_size"><br><br>
+
+    <label>Average Temperature (°C):</label>
+    <input type="number" id="temperature"><br><br>
+
+    <label>Has AC (Yes=1 / No=0):</label>
+    <input type="number" id="has_ac"><br><br>
+
+    <label>Peak Hour Usage (kWh):</label>
+    <input type="number" id="peak_usage"><br><br>
+
+    <button onclick="predictEnergy()">Predict Energy Consumption</button>
+
+    <h2 id="result"></h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
